@@ -12,19 +12,19 @@
     "symbol": "4063.T",
     "tier": "2. pBN Crucibles & Equipment",
     "thesis": "Single-supplier crucible constraint",
-    "price": 5640.0,
-    "prev_close": 5483.0,
-    "change_pct": "+2.86%",
-    "market_cap": "$10240.85B"
+    "price": 5960.0,
+    "prev_close": 5644.0,
+    "change_pct": "+5.60%",
+    "market_cap": "$10821.89B"
   },
   {
     "symbol": "SIVEF",
     "tier": "4. CW Lasers (CPO Light Source)",
     "thesis": "CPO transition bottleneck (2027-2028)",
-    "price": 1.22,
+    "price": 1.23,
     "prev_close": 1.17,
-    "change_pct": "+4.27%",
-    "market_cap": "$371.5M"
+    "change_pct": "+4.70%",
+    "market_cap": "$373.0M"
   },
   {
     "symbol": "AAOI",
