@@ -3,10 +3,10 @@
     "symbol": "AXTI",
     "tier": "1. Raw Materials / InP Substrates",
     "thesis": "Indium Phosphide supply bottleneck",
-    "price": 35.31,
+    "price": 36.6,
     "prev_close": 34.7,
-    "change_pct": "+1.77%",
-    "market_cap": "$2.32B"
+    "change_pct": "+5.48%",
+    "market_cap": "$2.41B"
   },
   {
     "symbol": "4063.T",
@@ -21,27 +21,27 @@
     "symbol": "SIVEF",
     "tier": "4. CW Lasers (CPO Light Source)",
     "thesis": "CPO transition bottleneck (2027-2028)",
-    "price": 1.26,
+    "price": 1.3,
     "prev_close": 1.31,
-    "change_pct": "-3.82%",
-    "market_cap": "$433.3M"
+    "change_pct": "-0.76%",
+    "market_cap": "$447.0M"
   },
   {
     "symbol": "AAOI",
     "tier": "5. Optical Modules Assembly",
     "thesis": "Hyperscaler capex direct beneficiary",
-    "price": 31.76,
+    "price": 32.34,
     "prev_close": 31.91,
-    "change_pct": "-0.46%",
-    "market_cap": "$2.88B"
+    "change_pct": "+1.35%",
+    "market_cap": "$2.94B"
   },
   {
     "symbol": "AEHR",
     "tier": "6. Testing & Validation",
     "thesis": "Optical component validation bottleneck",
-    "price": 51.51,
+    "price": 52.64,
     "prev_close": 52.52,
-    "change_pct": "-1.91%",
-    "market_cap": "$1.69B"
+    "change_pct": "+0.23%",
+    "market_cap": "$1.73B"
   }
 ]
